@@ -66,7 +66,6 @@
 - Sebastian Ehlert
 - ejatjon
 - Iago Emanuel
-- emirtkgz
 - Aritz Erkiaga
 - Oğuz Ersen
 - Boris Faure
@@ -208,6 +207,7 @@
 - tictactoe101
 - Ricky Tigg
 - Konstantin Tokarev
+- Emir Tokgöz
 - Traductor
 - Regen Tsai
 - Tsuki
