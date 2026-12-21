@@ -66,7 +66,6 @@
 - Sebastian Ehlert
 - ejatjon
 - Iago Emanuel
-- emirtkgz
 - Aritz Erkiaga
 - Oğuz Ersen
 - Boris Faure
@@ -123,6 +122,7 @@
 - Nallana Hari Krishna 
 - Barnala Bala Vamsi Krishna
 - Anubhav Kumar
+- Divyansh Singh Kushwaha
 - Karol M. Langner
 - Cristian Le
 - Justin Lecher
@@ -146,6 +146,7 @@
 - Geongi Moon
 - Anton Morgunov
 - mperez
+- mwety
 - Julien Nabet
 - nbehrnd
 - nicolazanna
@@ -207,6 +208,7 @@
 - tictactoe101
 - Ricky Tigg
 - Konstantin Tokarev
+- Emir Tokgöz
 - Traductor
 - Regen Tsai
 - Tsuki
