@@ -143,7 +143,6 @@
 - Marcus Minhorst
 - mirosnik1
 - Ivan Mitrichev
-- Geongi Moon
 - Anton Morgunov
 - mperez
 - mwety
@@ -166,6 +165,7 @@
 - peach280
 - Billy Wayne McCann, PhD.
 - Pietro026
+- pillose
 - pltmo
 - Tomáš Poláček
 - Sergey Ponomarev
